@@ -74,6 +74,3 @@ python run_all.py          # about 1 minute; writes outputs/tables and outputs/f
 
 All assumptions (stores, lead time, margins, holding rate, rule settings) live in `src/config.py`.
 
-## Credits
-
-The simulation approach was inspired by Samir Saci's retail inventory tutorials ([inventory-deterministic](https://github.com/samirsaci/inventory-deterministic), [inventory-periodic](https://github.com/samirsaci/inventory-periodic)). Evaluating forecasts by their inventory impact follows *Beyond Accuracy: Evaluating Forecasting Models by Multi-Echelon Inventory Cost* ([arXiv 2603.16815](https://arxiv.org/abs/2603.16815)). Data: M5 Forecasting competition (Walmart via Kaggle).
